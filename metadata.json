@@ -1,0 +1,6 @@
+{
+  "name": "GeoArcade",
+  "description": "An 8-bit retro arcade-style geography quiz featuring fast-paced timed rounds, retro powerups, offline gameplay, and global leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
